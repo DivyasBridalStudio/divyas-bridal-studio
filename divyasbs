@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Divya's Bridal Studio</title>
+
+<style>
+
+body{
+margin:0;
+font-family: 'Poppins', sans-serif;
+background:#fff8f6;
+color:#333;
+}
+
+/* HEADER */
+
+header{
+background:#000;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+header h1{
+color:#d4af37;
+font-size:36px;
+margin:0;
+}
+
+header p{
+font-style:italic;
+font-size:18px;
+}
+
+/* HERO SECTION */
+
+.hero{
+background-image:url("https://images.unsplash.com/photo-1606902965551-dce093cda6e7");
+background-size:cover;
+background-position:center;
+height:500px;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+}
+
+.hero h2{
+font-size:48px;
+background:rgba(0,0,0,0.5);
+padding:20px;
+border-radius:10px;
+}
+
+/* SECTION */
+
+section{
+padding:60px 20px;
+text-align:center;
+}
+
+section h2{
+color:#c79a2b;
+margin-bottom:20px;
+}
+
+/* SERVICES */
+
+.services{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:30px;
+}
+
+.service-box{
+background:white;
+width:250px;
+padding:20px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* GALLERY */
+
+.gallery{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:15px;
+}
+
+.gallery img{
+width:250px;
+height:300px;
+object-fit:cover;
+border-radius:10px;
+}
+
+/* BOOKING */
+
+.booking{
+background:#000;
+color:white;
+}
+
+button{
+background:#d4af37;
+border:none;
+padding:12px 25px;
+font-size:16px;
+border-radius:5px;
+cursor:pointer;
+}
+
+/* FOOTER */
+
+footer{
+background:#111;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<h1>Divya's Bridal Studio</h1>
+
+<p>"Your Dream Look, Our Passion"</p>
+
+</header>
+
+
+<div class="hero">
+
+<h2>Luxury Bridal Makeup Studio</h2>
+
+</div>
+
+
+<section>
+
+<h2>About Us</h2>
+
+<p>
+At Divya’s Bridal Studio, we specialize in creating elegant, flawless bridal looks
+for weddings, engagements, and special occasions. Our professional artists ensure
+you look stunning on your most memorable day.
+</p>
+
+</section>
+
+
+<section>
+
+<h2>Our Services</h2>
+
+<div class="services">
+
+<div class="service-box">
+<h3>Bridal Makeup</h3>
+<p>HD & Airbrush bridal makeup for weddings.</p>
+</div>
+
+<div class="service-box">
+<h3>Engagement Makeup</h3>
+<p>Soft glam looks perfect for engagement events.</p>
+</div>
+
+<div class="service-box">
+<h3>Party Makeup</h3>
+<p>Professional makeup for parties and functions.</p>
+</div>
+
+<div class="service-box">
+<h3>Hair Styling</h3>
+<p>Bridal hairstyles and saree draping.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section>
+
+<h2>Bridal Gallery</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec">
+
+<img src="https://images.unsplash.com/photo-1583391733956-6c78276477e1">
+
+<img src="https://images.unsplash.com/photo-1595781572981-d63151b232ed">
+
+<img src="https://images.unsplash.com/photo-1603575448369-1f2cbad4b3df">
+
+</div>
+
+</section>
+
+
+<section class="booking">
+
+<h2>Book Your Bridal Makeup</h2>
+
+<p>Contact us for bookings and bridal packages.</p>
+
+<button>WhatsApp Booking</button>
+
+</section>
+
+
+<footer>
+
+<p>Divya's Bridal Studio</p>
+
+<p>Your Dream Look, Our Passion</p>
+
+</footer>
+
+
+</body>
+</html>
